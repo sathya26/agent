@@ -1,0 +1,5 @@
+{
+ "instruction": "Classify and resolve ticket",
+ "input": "VPN not connecting from home",
+ "output": "Category: Network. Suggest restarting VPN client..."
+}
